@@ -1,0 +1,13 @@
+{
+  "name": "micro-frontend-root",
+  "version": "1.0.0",
+  "description": "Micro Frontend Application with React and Redux",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && cd container && npm install && cd ../dashboard && npm install && cd ../product && npm install && cd ../layout && npm install && cd ../login && npm install && cd ../payment && npm install",
+    "start:all": "concurrently \"cd container && npm start\" \"cd dashboard && npm start\" \"cd product && npm start\" \"cd layout && npm start\" \"cd login && npm start\" \"cd payment && npm start\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
